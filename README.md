@@ -3,6 +3,8 @@
 # 🤟 ASL Gesture Recognition
 **Computer vision · Deep learning · Transfer learning**
 
+**Portfolio owner & maintainer: [Shubham Tandale](https://github.com/tandaleshubham21)**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
@@ -53,4 +55,4 @@ Static image classification does not establish real-world sign-language translat
 
 ---
 
-**Shubham Tandale** · [More analytics projects](https://github.com/tandaleshubham21)
+**Maintained by Shubham Tandale** · [More analytics projects](https://github.com/tandaleshubham21)
